@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FIND LARGEST NUM</title>
+</head>
+<body>
+    enter 1st number : <input type="text" name="text" id="firstN"><br><br>
+    enter 2st number : <input type="text" name="text" id="secondN"><br><br>
+    enter 3st number : <input type="text" name="text" id="thirdN"><br><br>
+    <button onclick="CALlargestnum()">check largest number</button>
+    <p id="result"></p>
+    <script type="text/javascript">
+        function CALlargestnum(){
+        let firstnumber = document.getElementById("firstN").value;
+        let secondnumber = document.getElementById("secondN").value;
+        let thirdnumber = document.getElementById("thirdN").value;
+        let maxval = 0;
+
+        if(firstnumber>secondnumber){
+            maxval = firstnumber;
+        }else{
+            maxval = secondnumber;
+        }
+        if(thirdnumber > maxval){
+            maxval = thirdnumber;
+        }
+        document.getElementById("result").innerHTML =" largest of three num is : "+ maxval;
+        }
+    </script>
+    
+</body>
+</html>
